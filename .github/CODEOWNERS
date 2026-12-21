@@ -1,0 +1,31 @@
+# Paths that need a maintainer's review: agent instruction files, content
+# that language models read, and security-critical code. See "Untrusted
+# content" in AGENTS.md. Keep this list in step with PATTERNS in
+# .github/workflows/sensitive-paths.yml.
+
+# Agent instruction files, wherever they appear.
+AGENTS.md                               @Kenbak
+AGENTS.override.md                      @Kenbak
+CLAUDE.md                               @Kenbak
+.cursor/                                @Kenbak
+.cursorrules                            @Kenbak
+.claude/                                @Kenbak
+.agents/                                @Kenbak
+SKILL.md                                @Kenbak
+/.github/copilot-instructions.md        @Kenbak
+
+# This policy's own enforcement.
+/.github/CODEOWNERS                     @Kenbak
+/.github/workflows/sensitive-paths.yml  @Kenbak
+
+# Payment verification, client and middleware.
+/src/                                   @Kenbak
+
+# Package and publish.
+/package.json                           @Kenbak
+/.npmignore                             @Kenbak
+/.github/workflows/                     @Kenbak
+
+# Docs that developers and AI agents read.
+/README.md                              @Kenbak
+/docs/                                  @Kenbak
